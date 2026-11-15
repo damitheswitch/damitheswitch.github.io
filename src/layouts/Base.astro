@@ -1,5 +1,5 @@
 ---
-import { site } from '../data/resume';
+import { site, languages } from '../data/resume';
 
 interface Props {
   title?: string;
@@ -30,7 +30,7 @@ const personSchema = {
     { '@type': 'CollegeOrUniversity', name: 'Xidian University' },
     { '@type': 'CollegeOrUniversity', name: 'China Jiliang University' },
   ],
-  knowsLanguage: ['Arabic', 'English', 'French', 'Chinese', 'Spanish', 'German'],
+  knowsLanguage: languages.map((language) => language.name),
   sameAs: [
     site.socials.github,
     site.socials.linkedin,

@@ -31,18 +31,38 @@ export const rotatorPhrases = [
   'am open to opportunities.',
 ];
 
+export const heroTerminal = {
+  focus: 'AI for biology · aging research · multi-agent systems',
+  study: 'm.sc. AI @ Xidian',
+  status: 'researching AI for biology',
+};
+
+export const contactIntro = "I'm open to research collaborations, internships, freelance work, or just a good conversation about multi-agent systems and AI for biology and aging.";
+
 export const about = [
   "I'm passionate about building software that feels intelligent: multi-agent systems that automate complex workflows, and backend systems that tie everything together. I enjoy taking ideas from prototype to production.",
-  "I'm currently pursuing an M.Sc. in Artificial Intelligence at Xidian University, where I'm exploring multi-agent systems and bio/brain-inspired computing in various fields. Before that, I worked as an AI Agent Engineer in Hangzhou, building production agent systems for e-commerce automation.",
-  'Right now I\'m building The Real China, a community review platform where international students share honest takes on Chinese universities. It grew out of my own path: born in Morocco, now studying and working in China.',
+  "I'm currently pursuing an M.Sc. in Artificial Intelligence at Xidian University, where I study multi-agent systems and apply AI to questions in biology and aging. Before that, I worked as an AI Agent Engineer in Hangzhou, building production agent systems for e-commerce automation.",
+  "My current research spans brain-network models, geroprotector evidence, and the evaluation of rejuvenation claims using epigenetic clocks. Earlier studies in life sciences gave me a foundation in biology that informs this work.",
   "I also co-founded AIRMN (AI Research Moroccan Network), a global Discord community for AI researchers, students, and engineers connected to Morocco. It has grown to 100+ active contributors, and our multi-agent LLM paper came out of a collaboration inside the community.",
 ];
 
 export const currently = [
   'Multi-Agent Systems',
-  'Bio/Brain-Inspired Computing',
-  'AI for Healthcare & Genomics',
+  'AI for Biology',
+  'Aging & Epigenetic Clocks',
 ];
+
+export const collaboration = {
+  label: '07 · collaborate',
+  title: 'Hard problems, shared effort.',
+  intro: "I'm actively looking for collaborators working on similar research questions in multi-agent systems and AI for biology and aging.",
+  invitation: "Let's form a team, pool compute, data, and expertise, and work through hard problems together. If our interests overlap, I'd like to hear what you're exploring and where we could contribute to each other's work.",
+  action: 'discuss a research idea →',
+  subject: 'Research collaboration',
+  communityAction: 'meet researchers in AIRMN ↗',
+};
+
+export const projectHeading = 'Built & in progress';
 
 export interface ExperienceItem {
   role: string;
@@ -94,11 +114,18 @@ export interface Publication {
   authors: string[];
   venue: string;
   year: string;
-  url: string;
+  url?: string;
   note?: string;
 }
 
 export const publications: Publication[] = [
+  {
+    title: 'Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy',
+    authors: ['Imad Charradi', 'Rongfang Wang'],
+    venue: 'bioRxiv preprint',
+    year: '2026',
+    note: 'An audit of hidden array reuse and its consequences for epigenetic clock evaluation. Under review.',
+  },
   {
     title: 'Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions',
     authors: ['Anouar Imel', 'Imad Charradi', 'Abderrahman Sghir', 'Khalil El Khammar'],
@@ -170,11 +197,25 @@ export const projects: Project[] = [
     live: 'https://therealchina.net',
   },
   {
-    title: 'Epigenetic Age Prediction: MAPLE Study',
-    subtitle: 'DNA Methylation · In Progress',
+    title: 'BrainIB: Replication & Extension',
+    subtitle: 'Brain Networks · In Progress',
     description:
-      'Review and reproduction of MAPLE (Zhang et al., Nature Computational Science, 2026), a pairwise-learning epigenetic age predictor. Analyzing where its robustness comes from and how to use it at inference. Medical Information Processing course project.',
-    tags: ['DNA Methylation', 'Pairwise Learning', 'Python', 'Reproduction'],
+      'Reproducing graph information bottleneck models for brain-network analysis and developing a follow-up study. Current work focuses on evaluation protocols, generalization across acquisition sites, and possible extensions to brain-age prediction.',
+    tags: ['Brain Networks', 'Graph Learning', 'Reproducibility', 'PyTorch'],
+  },
+  {
+    title: 'Geroprotector Audit',
+    subtitle: 'Aging Research · In Progress',
+    description:
+      'An ongoing research audit of the evidence behind geroprotectors and their reported effects on aging.',
+    tags: ['Geroprotectors', 'Aging', 'Research Audit'],
+  },
+  {
+    title: 'Rejuvenation Audit',
+    subtitle: 'Epigenetic Clocks & Reprogramming · In Progress',
+    description:
+      'Auditing what changes in epigenetic clock estimates during cell reprogramming actually measure, with a focus on age, cell identity, and evaluation reliability. The work combines literature review, public-data audits, and bounded pilot studies.',
+    tags: ['DNA Methylation', 'Aging', 'Cell Reprogramming', 'Python'],
   },
   {
     title: 'AIRMN',
@@ -278,6 +319,12 @@ export const education: Education[] = [
     period: 'Sep 2022 - Jun 2026',
     details: 'GPA 86.3%. Merit-based scholarship awarded 4 years in a row.',
   },
+  {
+    school: 'Ibn Zohr University · CUAM, Ait Melloul, Morocco',
+    degree: 'Undergraduate studies in Life Sciences',
+    period: '2020 - 2022',
+    details: 'Attended into the fourth semester of the second year; withdrew with no degree awarded. This coursework gave me a foundation in biology that informs my current research.',
+  },
 ];
 
 export const certificates = [
@@ -290,10 +337,10 @@ export const certificates = [
 ];
 
 export const languages = [
-  { name: 'Arabic', level: 'Native' },
-  { name: 'English', level: 'C1' },
-  { name: 'French', level: 'B2' },
-  { name: 'Mandarin', level: 'HSK 3' },
+  { name: 'Arabic', code: 'ar', level: 'Native' },
+  { name: 'English', code: 'en', level: 'C1' },
+  { name: 'French', code: 'fr', level: 'B2' },
+  { name: 'Mandarin', code: 'zh', level: 'HSK 3' },
 ];
 
 export const volunteering = [

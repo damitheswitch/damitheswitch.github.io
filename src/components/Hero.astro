@@ -1,5 +1,5 @@
 ---
-import { site, rotatorPhrases } from '../data/resume';
+import { site, rotatorPhrases, heroTerminal, languages } from '../data/resume';
 ---
 
 <section class="hero" id="top">
@@ -78,11 +78,11 @@ import { site, rotatorPhrases } from '../data/resume';
         <p><span class="p">$</span> whoami</p>
         <p class="out">imad-charradi</p>
         <p><span class="p">$</span> cat focus.txt</p>
-        <p class="out">ai-agents · bio/brain-inspired · backends</p>
+        <p class="out">{heroTerminal.focus}</p>
         <p><span class="p">$</span> ./current_status</p>
-        <p class="out">m.sc. ai @ xidian · <span class="ok">building trc</span></p>
+        <p class="out">{heroTerminal.study} · <span class="ok">{heroTerminal.status}</span></p>
         <p><span class="p">$</span> langs --spoken</p>
-        <p class="out">ar · en · fr · zh · es</p>
+        <p class="out">{languages.map((language) => language.code).join(' · ')}</p>
         <p><span class="p">$</span> <span class="caret"></span></p>
       </div>
     </div>

@@ -13,9 +13,7 @@ import { publications, openSource, site } from '../data/resume';
         publications.map((p) => (
           <article class="paper reveal">
             <h4>
-              <a href={p.url} target="_blank" rel="noopener">
-                {p.title}
-              </a>
+              {p.url ? <a href={p.url} target="_blank" rel="noopener">{p.title}</a> : p.title}
             </h4>
             <p class="authors">
               {p.authors.map((a, i) => (

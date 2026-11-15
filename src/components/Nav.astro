@@ -8,6 +8,7 @@ const links = [
   { href: '#projects', label: 'projects' },
   { href: '#skills', label: 'skills' },
   { href: '#education', label: 'education' },
+  { href: '#collaborate', label: 'collaborate' },
   { href: '#contact', label: 'contact' },
 ];
 ---
@@ -53,6 +54,7 @@ const links = [
   }
 
   .nav {
+    max-width: 1280px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -84,7 +86,7 @@ const links = [
   .links {
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: 20px;
     list-style: none;
   }
 
@@ -187,8 +189,8 @@ const links = [
     }
   }
 
-  /* 7 links + resume button no longer fit a row below ~1040px */
-  @media (max-width: 1040px) {
+  /* Keep all eight links and the resume button clear of the logo. */
+  @media (max-width: 1180px) {
     .menu-btn {
       display: flex;
     }
