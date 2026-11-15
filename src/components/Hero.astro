@@ -32,7 +32,7 @@ import { site, rotatorPhrases, heroTerminal, languages } from '../data/resume';
 
       <div class="ctas">
         <a href="#projects" class="btn primary">view projects</a>
-        <span class="btn ghost stale" aria-disabled="true">resume · updating soon</span>
+        <a class="btn ghost" href={site.cv.url} download>{site.cv.label} ↓</a>
       </div>
 
       <div class="socials">
@@ -240,15 +240,6 @@ import { site, rotatorPhrases, heroTerminal, languages } from '../data/resume';
     border-color: var(--accent);
     color: var(--accent);
     transform: translateY(-2px);
-  }
-
-  .btn.stale,
-  .btn.stale:hover {
-    cursor: default;
-    opacity: 0.6;
-    border-color: var(--border-hover);
-    color: var(--text-dim);
-    transform: none;
   }
 
   .socials {

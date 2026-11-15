@@ -35,7 +35,7 @@ const links = [
         ))
       }
       <li>
-        <span class="cv-btn cv-stale" aria-disabled="true">resume · soon</span>
+        <a class="cv-btn" href={site.cv.url} download>{site.cv.label}</a>
       </li>
     </ul>
   </nav>
@@ -119,15 +119,6 @@ const links = [
   .cv-btn:hover {
     background: var(--accent-dim);
     transform: translateY(-1px);
-  }
-
-  .cv-stale,
-  .cv-stale:hover {
-    cursor: default;
-    white-space: nowrap;
-    opacity: 0.6;
-    background: none;
-    transform: none;
   }
 
   .menu-btn {
