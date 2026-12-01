@@ -27,7 +27,7 @@ export const rotatorPhrases = [
   'build multi-agent systems.',
   'am an AI researcher.',
   'shipped therealchina.net.',
-  'co-authored a paper on LLM memory.',
+  'write papers on AI and aging.',
   'co-founded AIRMN, an AI community.',
   'am open to opportunities.',
 ];
@@ -43,7 +43,7 @@ export const contactIntro = "I'm open to research collaborations, internships, f
 export const about = [
   "I'm passionate about building software that feels intelligent: multi-agent systems that automate complex workflows, and backend systems that tie everything together. I enjoy taking ideas from prototype to production.",
   "I'm currently pursuing an M.Sc. in Artificial Intelligence at Xidian University, where I study multi-agent systems and apply AI to questions in biology and aging. Before that, I worked as an AI Agent Engineer in Hangzhou, building production agent systems for e-commerce automation.",
-  "My current research spans brain-network models, geroprotector evidence, and the evaluation of rejuvenation claims using epigenetic clocks. Earlier studies in life sciences gave me a foundation in biology that informs this work.",
+  "I study how dataset construction and evaluation choices affect results in AI for biology. My recent work includes a preprint on compound rankings in worm lifespan benchmarks, an audit of dataset overlap in epigenetic clocks, and a replication study of a brain-network model. I started out studying life sciences.",
   "I also co-founded AIRMN (AI Research Moroccan Network), a global Discord community for AI researchers, students, and engineers connected to Morocco. It has grown to 100+ active contributors, and our multi-agent LLM paper came out of a collaboration inside the community.",
 ];
 
@@ -117,15 +117,24 @@ export interface Publication {
   year: string;
   url?: string;
   note?: string;
+  links?: { label: string; url: string }[];
 }
 
 export const publications: Publication[] = [
   {
-    title: 'Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy',
-    authors: ['Imad Charradi', 'Rongfang Wang'],
-    venue: 'bioRxiv preprint',
+    title: 'Compound rankings in worm lifespan benchmarks differ by the study supplying the label',
+    authors: ['Imad Charradi'],
+    venue: 'Research Square preprint · v1',
     year: '2026',
-    note: 'An audit of hidden array reuse and its consequences for epigenetic clock evaluation. Under review.',
+    url: 'https://www.researchsquare.com/article/rs-11884121/v1',
+    links: [
+      {
+        label: 'PDF',
+        url: 'https://assets-eu.researchsquare.com/files/rs-11884121/v1_covered_70f6a20d-0ca1-4f9e-805b-e5b8e8610159.pdf?c=1796049454',
+      },
+      { label: 'DOI', url: 'https://doi.org/10.21203/rs.3.rs-11884121/v1' },
+      { label: 'Code & data', url: 'https://doi.org/10.5281/zenodo.24538122' },
+    ],
   },
   {
     title: 'Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions',
@@ -134,6 +143,16 @@ export const publications: Publication[] = [
     year: '2026',
     url: 'https://arxiv.org/abs/2610.37624',
     note: 'This is v1. An improved version is in preparation and will be posted after conference submission.',
+  },
+  {
+    title: 'Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy',
+    authors: ['Imad Charradi', 'Rongfang Wang'],
+    venue: 'Manuscript',
+    year: '2026',
+    note: 'An audit of hidden array reuse and its consequences for epigenetic clock evaluation.',
+    links: [
+      { label: 'Code', url: 'https://github.com/damitheswitch/hidden-replicates-methylation' },
+    ],
   },
 ];
 
@@ -192,30 +211,30 @@ export const projects: Project[] = [
     title: 'The Real China (TRC)',
     subtitle: 'Live Product · Passion Project',
     description:
-      'Community-driven platform where international students share honest reviews of Chinese universities. Born from navigating the process myself. Live in production: seeded directory of 580+ universities, no-login review flow, real users.',
+      'Built a live platform where international students can browse 580+ Chinese universities and share reviews without creating an account. Recent work added tools for review authors to manage comments.',
     tags: ['TypeScript', 'Supabase', 'Netlify', 'Full-Stack'],
     repo: 'https://github.com/damitheswitch/therealchina',
     live: 'https://therealchina.net',
   },
   {
-    title: 'BrainIB: Replication & Extension',
-    subtitle: 'Brain Networks · In Progress',
+    title: 'BrainIB: Replication Audit',
+    subtitle: 'Brain Networks · Completed Report',
     description:
-      'Reproducing graph information bottleneck models for brain-network analysis and developing a follow-up study. Current work focuses on evaluation protocols, generalization across acquisition sites, and possible extensions to brain-age prediction.',
+      'Completed a replication report on a graph information bottleneck model for brain networks. Compared the released model with simpler baselines and tested how implementation and evaluation choices affected the results.',
     tags: ['Brain Networks', 'Graph Learning', 'Reproducibility', 'PyTorch'],
   },
   {
-    title: 'Geroprotector Audit',
-    subtitle: 'Aging Research · In Progress',
+    title: 'Geroprotector Discovery Evidence Review',
+    subtitle: 'Aging Research · Manuscript in Progress',
     description:
-      'An ongoing research audit of the evidence behind geroprotectors and their reported effects on aging.',
-    tags: ['Geroprotectors', 'Aging', 'Research Audit'],
+      'Following my worm lifespan benchmark preprint, I am reviewing how computational studies nominate candidate geroprotectors and how often those candidates are tested in lifespan experiments.',
+    tags: ['Geroprotectors', 'Aging', 'Evidence Review'],
   },
   {
     title: 'Rejuvenation Audit',
-    subtitle: 'Epigenetic Clocks & Reprogramming · In Progress',
+    subtitle: 'Epigenetic Clocks & Reprogramming · Pilot Studies',
     description:
-      'Auditing what changes in epigenetic clock estimates during cell reprogramming actually measure, with a focus on age, cell identity, and evaluation reliability. The work combines literature review, public-data audits, and bounded pilot studies.',
+      'Ran two pilots on public datasets to examine how epigenetic clocks respond during partial reprogramming and direct cell conversion, and what those clock changes can tell us about biological age.',
     tags: ['DNA Methylation', 'Aging', 'Cell Reprogramming', 'Python'],
   },
   {

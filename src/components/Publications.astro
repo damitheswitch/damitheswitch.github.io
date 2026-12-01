@@ -27,6 +27,13 @@ import { publications, openSource, site } from '../data/resume';
               {p.venue} · {p.year}
             </p>
             {p.note && <p class="note">{p.note}</p>}
+            {p.links?.length && (
+              <ul class="paper-links" aria-label={`Resources for ${p.title}`}>
+                {p.links.map(({ label, url }) => (
+                  <li><a href={url} target="_blank" rel="noopener">{label}</a></li>
+                ))}
+              </ul>
+            )}
           </article>
         ))
       }
@@ -104,7 +111,30 @@ import { publications, openSource, site } from '../data/resume';
     transition: color 0.2s;
   }
 
-  .paper h4 a:hover {
+  .paper h4 a:is(:hover, :focus-visible) {
+    color: var(--accent);
+  }
+
+  .paper-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    list-style: none;
+    margin-top: 12px;
+    font-family: var(--mono);
+    font-size: 0.8rem;
+  }
+
+  .paper-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    color: var(--text-dim);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .paper-links a:is(:hover, :focus-visible) {
     color: var(--accent);
   }
 
