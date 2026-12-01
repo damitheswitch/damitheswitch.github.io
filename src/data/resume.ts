@@ -1,10 +1,11 @@
 export const site = {
   name: 'Imad Charradi',
   handle: 'damitheswitch',
-  role: 'AI Software Engineer',
-  tagline: 'I build AI agents and the backend systems that tie them together.',
+  role: 'AI Researcher',
+  interests: 'AI agents · Longevity research',
+  tagline: 'I work on AI and biology, with a focus on aging. I also build multi-agent systems.',
   description:
-    "Imad Charradi (@damitheswitch): AI software engineer building AI agents and backend systems. M.Sc. AI at Xidian University. Open to opportunities.",
+    "Imad Charradi (@damitheswitch) works on AI, computational biology, aging research, and multi-agent systems. M.Sc. student in AI at Xidian University.",
   location: "Xi'an, China · Morocco",
   email: 'charradiimad7@gmail.com',
   cv: { url: '/Imad_Charradi_CV.pdf', label: 'resume' },
@@ -23,13 +24,13 @@ export const site = {
 };
 
 export const rotatorPhrases = [
-  'am an AI grad student at Xidian.',
+  'work on AI and biology.',
+  'study aging with computational tools.',
   'build multi-agent systems.',
-  'am an AI researcher.',
+  'am an AI grad student at Xidian.',
   'shipped therealchina.net.',
-  'write papers on AI and aging.',
   'co-founded AIRMN, an AI community.',
-  'am open to opportunities.',
+  'am open to research opportunities.',
 ];
 
 export const heroTerminal = {

@@ -4,14 +4,15 @@ import { publications, openSource, site } from '../data/resume';
 
 <section id="publications">
   <div class="container">
-    <p class="section-label">03 · publications</p>
+    <p class="section-label">01 · publications</p>
     <h2 class="section-title">Research &amp; open source</h2>
 
     <h3 class="col-label">papers and preprints</h3>
     <div class="papers">
       {
-        publications.map((p) => (
-          <article class="paper reveal">
+        publications.map((p, i) => (
+          <article class:list={["paper", "reveal", { featured: i === 0 }]}>
+            {i === 0 && <p class="featured-label">featured preprint</p>}
             <h4>
               {p.url ? <a href={p.url} target="_blank" rel="noopener">{p.title}</a> : p.title}
             </h4>
@@ -94,6 +95,18 @@ import { publications, openSource, site } from '../data/resume';
   .paper:hover {
     border-color: var(--border-hover);
     box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  }
+
+  .paper.featured {
+    border-color: var(--border-hover);
+    background: var(--bg-elev);
+  }
+
+  .featured-label {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--accent);
+    margin-bottom: 14px;
   }
 
   .paper h4 {

@@ -10,11 +10,12 @@ import { site, rotatorPhrases, heroTerminal, languages } from '../data/resume';
         Imad Charradi<span class="accent">.</span>
       </h1>
       <h2 class="role">{site.role}</h2>
+      <p class="interests">{site.interests}</p>
       <p class="tagline">
         <span class="sr-only">{site.tagline}</span>
         <span aria-hidden="true">
           <span class="i">I</span>
-          <span id="typed"></span><span class="type-caret"></span>
+          <span id="typed">{rotatorPhrases[0]}</span><span class="type-caret"></span>
         </span>
       </p>
 
@@ -26,12 +27,13 @@ import { site, rotatorPhrases, heroTerminal, languages } from '../data/resume';
           {site.location}
         </span>
         <span class="meta-item status">
-          <span class="dot"></span> open to opportunities
+          <span class="dot"></span> open to research opportunities
         </span>
       </div>
 
       <div class="ctas">
-        <a href="#projects" class="btn primary">view projects</a>
+        <a href="#publications" class="btn primary">view research</a>
+        <a href="#projects" class="btn ghost">view projects</a>
         <a class="btn ghost" href={site.cv.url} download>{site.cv.label} ↓</a>
       </div>
 
@@ -141,6 +143,12 @@ import { site, rotatorPhrases, heroTerminal, languages } from '../data/resume';
     font-weight: 600;
     color: var(--text-dim);
     margin-top: 10px;
+  }
+
+  .interests {
+    margin-top: 6px;
+    color: var(--text-dim);
+    font-size: 1rem;
   }
 
   .tagline {
@@ -343,6 +351,14 @@ import { site, rotatorPhrases, heroTerminal, languages } from '../data/resume';
       min-height: auto;
     }
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    .type-caret,
+    .caret,
+    .status .dot {
+      animation: none;
+    }
+  }
 </style>
 
 <script define:vars={{ phrases: rotatorPhrases }}>
@@ -352,9 +368,8 @@ import { site, rotatorPhrases, heroTerminal, languages } from '../data/resume';
       el.textContent = phrases[0];
     } else {
       let pi = 0;
-      let ci = 0;
-      let deleting = false;
-      const holds = [1400, 2200, 1600, 2200, 2400, 1600];
+      let ci = phrases[0].length;
+      let deleting = true;
       const tick = () => {
         const phrase = phrases[pi];
         if (!deleting) {
@@ -362,7 +377,7 @@ import { site, rotatorPhrases, heroTerminal, languages } from '../data/resume';
           el.textContent = phrase.slice(0, ci);
           if (ci === phrase.length) {
             deleting = true;
-            setTimeout(tick, holds[pi]);
+            setTimeout(tick, 2200);
             return;
           }
           setTimeout(tick, 55);
@@ -378,7 +393,7 @@ import { site, rotatorPhrases, heroTerminal, languages } from '../data/resume';
           setTimeout(tick, 28);
         }
       };
-      setTimeout(tick, 700);
+      setTimeout(tick, 3000);
     }
   }
 </script>
