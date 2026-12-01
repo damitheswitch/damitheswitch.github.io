@@ -148,10 +148,12 @@ export const publications: Publication[] = [
   {
     title: 'Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy',
     authors: ['Imad Charradi', 'Rongfang Wang'],
-    venue: 'Manuscript',
+    venue: 'Research Square preprint · v1',
     year: '2026',
+    url: 'https://www.researchsquare.com/article/rs-11898022/v1',
     note: 'An audit of hidden array reuse and its consequences for epigenetic clock evaluation.',
     links: [
+      { label: 'DOI', url: 'https://doi.org/10.21203/rs.3.rs-11898022/v1' },
       { label: 'Code', url: 'https://github.com/damitheswitch/hidden-replicates-methylation' },
     ],
   },
