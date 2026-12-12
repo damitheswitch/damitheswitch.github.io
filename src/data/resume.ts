@@ -140,10 +140,10 @@ export const publications: Publication[] = [
   {
     title: 'Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions',
     authors: ['Anouar Imel', 'Imad Charradi', 'Abderrahman Sghir', 'Khalil El Khammar'],
-    venue: 'arXiv preprint arXiv:2610.37624',
+    venue: 'Accepted at AAAI TrustAgent Workshop · arXiv:2610.37624',
     year: '2026',
     url: 'https://arxiv.org/abs/2610.37624',
-    note: 'This is v1. An improved version is in preparation and will be posted after conference submission.',
+    note: 'Accepted at the AAAI TrustAgent Workshop. Camera-ready version in preparation.',
   },
   {
     title: 'Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy',
@@ -218,6 +218,22 @@ export const projects: Project[] = [
     tags: ['TypeScript', 'Supabase', 'Netlify', 'Full-Stack'],
     repo: 'https://github.com/damitheswitch/therealchina',
     live: 'https://therealchina.net',
+  },
+  {
+    title: 'JUMP Senescence Morphology Audit',
+    subtitle: 'Cell Painting · Preregistered Audit',
+    description:
+      'Preregistered evaluation of whether JUMP cpg0016 and PERISCOPE Cell Painting atlases can rank genetic regulators of senescence-like arrest morphology. Found that apoptosis norm dominance, cell-count essentiality, feature pruning, and short assay windows confound both linear and cosine arrest scores.',
+    tags: ['Cell Painting', 'Aging', 'Preregistered Audit', 'Python'],
+    repo: 'https://github.com/damitheswitch/jump-senescence-audit',
+  },
+  {
+    title: 'Liver mRNA Nuclear Retention Benchmark',
+    subtitle: 'Spatial Transcriptomics · Measurement Audit',
+    description:
+      'Cross-assay benchmark of nuclear-to-cytoplasmic mRNA density ratios in liver across Xenium 5K, Visium HD (HiVis), and bulk fractionation. Audited 3 um perinuclear ring geometry bias, depth thinning vs cytoplasmic loss, and slide-column age confounding in SenNet JAX data.',
+    tags: ['Spatial Transcriptomics', 'Xenium', 'Aging', 'Python'],
+    repo: 'https://github.com/damitheswitch/liver-mrna-nuclear-retention',
   },
   {
     title: 'BrainIB: Replication Audit',

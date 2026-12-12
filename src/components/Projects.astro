@@ -34,7 +34,15 @@ import { projects, site, projectHeading } from '../data/resume';
                 )}
               </div>
             </div>
-            <h3>{p.title}</h3>
+            <h3>
+              {(p.live || p.repo) ? (
+                <a href={p.live || p.repo} target="_blank" rel="noopener">
+                  {p.title}
+                </a>
+              ) : (
+                p.title
+              )}
+            </h3>
             {p.subtitle && <p class="subtitle">{p.subtitle}</p>}
             <p class="desc">{p.description}</p>
             <ul class="tags">
@@ -111,6 +119,15 @@ import { projects, site, projectHeading } from '../data/resume';
     font-size: 1.08rem;
     font-weight: 600;
     letter-spacing: -0.01em;
+  }
+
+  .card h3 a {
+    color: var(--text);
+    transition: color 0.2s;
+  }
+
+  .card h3 a:is(:hover, :focus-visible) {
+    color: var(--accent);
   }
 
   .subtitle {
