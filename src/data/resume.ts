@@ -42,10 +42,9 @@ export const heroTerminal = {
 export const contactIntro = "I'm open to research collaborations, internships, freelance work, or just a good conversation about multi-agent systems and AI for biology and aging.";
 
 export const about = [
-  "I'm passionate about building software that feels intelligent: multi-agent systems that automate complex workflows, and backend systems that tie everything together. I enjoy taking ideas from prototype to production.",
-  "I'm currently pursuing an M.Sc. in Artificial Intelligence at Xidian University, where I study multi-agent systems and apply AI to questions in biology and aging. Before that, I worked as an AI Agent Engineer in Hangzhou, building production agent systems for e-commerce automation.",
-  "I study how dataset construction and evaluation choices affect results in AI for biology. My recent work includes a preprint on compound rankings in worm lifespan benchmarks, an audit of dataset overlap in epigenetic clocks, and a replication study of a brain-network model. I started out studying life sciences.",
-  "I also co-founded AIRMN (AI Research Moroccan Network), a global Discord community for AI researchers, students, and engineers connected to Morocco. It has grown to 100+ active contributors, and our multi-agent LLM paper came out of a collaboration inside the community.",
+  "I started out studying life sciences in Morocco, switched to computer science in China, and am now doing an M.Sc. in Artificial Intelligence at Xidian University.",
+  "My work sits at the intersection of AI and aging biology. Mostly, I audit whether published benchmarks, epigenetic clocks, and biological claims actually hold up under clean evaluation: hidden array reuse in methylation clocks, label-origin bias in worm lifespan screens, Cell Painting senescence assays, spatial transcriptomics, and memory-constrained LLM committees.",
+  "Before Xidian, I built production AI agent workflows in Hangzhou and shipped therealchina.net. I also co-founded AIRMN, a community of 100+ Moroccan AI researchers and builders, where our accepted AAAI TrustAgent Workshop paper started.",
 ];
 
 export const currently = [
