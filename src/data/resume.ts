@@ -34,7 +34,7 @@ export const rotatorPhrases = [
 ];
 
 export const heroTerminal = {
-  focus: 'AI for biology · aging research · multi-agent systems',
+  focus: 'AI for biology · aging research · multi-agent evaluation',
   study: 'm.sc. AI @ Xidian',
   status: 'researching AI for biology',
 };
@@ -48,9 +48,38 @@ export const about = [
 ];
 
 export const currently = [
-  'Multi-Agent Systems',
-  'AI for Biology',
-  'Aging & Epigenetic Clocks',
+  'AI for Biology & Aging',
+  'Epigenetics & Longevity Benchmarks',
+  'Multi-Agent Evaluation & Collective Memory',
+];
+
+export interface NewsItem {
+  date: string;
+  text: string;
+  url?: string;
+}
+
+export const news: NewsItem[] = [
+  {
+    date: 'Dec 2026',
+    text: 'Submitted hidden DNA methylation array reuse manuscript (methylaudit) to Genome Biology.',
+    url: 'https://doi.org/10.21203/rs.3.rs-11898022/v1',
+  },
+  {
+    date: 'Dec 2026',
+    text: 'Accepted at AAAI TrustAgent Workshop: Rare, Relevant, and Still Wrong (multi-agent LLM memory).',
+    url: 'https://huggingface.co/spaces/AIRMN-1/collective-memory-demo',
+  },
+  {
+    date: 'Dec 2026',
+    text: 'Released 3 open aging benchmarks (10/10 Kaggle + Hugging Face) and 3 interactive Hugging Face Spaces.',
+    url: 'https://huggingface.co/DAMIcn',
+  },
+  {
+    date: 'Oct 2026',
+    text: 'Co-founded AIRMN (AI Research Moroccan Network), grown to 100+ active researchers and builders.',
+    url: 'https://github.com/damitheswitch/airmn',
+  },
 ];
 
 export const collaboration = {
@@ -175,20 +204,28 @@ export interface OpenSourceItem {
 
 export const openSource: OpenSourceItem[] = [
   {
+    title: 'methylaudit',
+    year: '2026',
+    description:
+      'Open-source Python CLI and auditing graph for detecting hidden reused and same-source DNA methylation arrays across public GEO cohorts before epigenetic clock evaluation.',
+    url: 'https://github.com/damitheswitch/hidden-replicates-methylation',
+    tags: ['Software', 'Epigenetics', 'GitHub', 'HF Space'],
+  },
+  {
     title: 'drugage-worm-lifespan-benchmark',
     year: '2026',
     description:
       'Study-split, source-annotated C. elegans lifespan benchmark cohorts (Ribeiro, Barardo, Kapsiani, AgeXtend) and parsed DrugAge reference tables for leakage-safe geroprotector ML.',
     url: 'https://huggingface.co/datasets/DAMIcn/drugage-worm-lifespan-benchmark',
-    tags: ['Dataset', 'Aging', 'Hugging Face', 'Kaggle'],
+    tags: ['Dataset', 'Aging', 'Hugging Face', 'Kaggle 10/10'],
   },
   {
     title: 'jump-senescence-audit',
     year: '2026',
     description:
-      'Scored perturbation tables across 12,597 ORF genes, 7,974 CRISPR knockouts, and 115,193 compounds from JUMP cpg0016 and PERISCOPE for preregistered senescence morphology auditing.',
+      'Scored perturbation tables across 12,597 ORF genes, 7,974 CRISPR knockouts, and 115,193 compounds from JUMP cpg0016 and PERISCOPE for preregistered senescence morphology evaluation.',
     url: 'https://huggingface.co/datasets/DAMIcn/jump-senescence-audit',
-    tags: ['Dataset', 'Cell Painting', 'Hugging Face', 'Kaggle'],
+    tags: ['Dataset', 'Cell Painting', 'Hugging Face', 'Kaggle 10/10'],
   },
   {
     title: 'liver-mrna-nuclear-retention',
@@ -196,7 +233,7 @@ export const openSource: OpenSourceItem[] = [
     description:
       'Cross-assay spatial transcriptomics benchmark tables comparing nuclear-to-cytoplasmic mRNA density ratios across Xenium 5K, Visium HD (HiVis), bulk fractionation, and SenNet JAX.',
     url: 'https://huggingface.co/datasets/DAMIcn/liver-mrna-nuclear-retention',
-    tags: ['Dataset', 'Spatial Transcriptomics', 'Hugging Face', 'Kaggle'],
+    tags: ['Dataset', 'Spatial Transcriptomics', 'Hugging Face', 'Kaggle 10/10'],
   },
   {
     title: 'china-universities',
@@ -204,7 +241,7 @@ export const openSource: OpenSourceItem[] = [
     description:
       'Open dataset of 582 Chinese universities: names, location, 985/211 tags, rankings, and crests. 1,200+ downloads across Hugging Face and Kaggle.',
     url: 'https://huggingface.co/datasets/DAMIcn/china-universities',
-    tags: ['Dataset', 'Hugging Face', 'Kaggle'],
+    tags: ['Dataset', 'Hugging Face', 'Kaggle 10/10'],
   },
 ];
 
@@ -241,15 +278,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: 'The Real China (TRC)',
-    subtitle: 'Live Product · Passion Project',
-    description:
-      'Built a live platform where international students can browse 580+ Chinese universities and share reviews without creating an account. Recent work added tools for review authors to manage comments.',
-    tags: ['TypeScript', 'Supabase', 'Netlify', 'Full-Stack'],
-    repo: 'https://github.com/damitheswitch/therealchina',
-    live: 'https://therealchina.net',
-  },
-  {
     title: 'JUMP Senescence Morphology Audit',
     subtitle: 'Cell Painting · Preregistered Audit',
     description:
@@ -266,6 +294,15 @@ export const projects: Project[] = [
     tags: ['Spatial Transcriptomics', 'Xenium', 'Aging', 'Python'],
     repo: 'https://github.com/damitheswitch/liver-mrna-nuclear-retention',
     live: 'https://huggingface.co/datasets/DAMIcn/liver-mrna-nuclear-retention',
+  },
+  {
+    title: 'The Real China (TRC)',
+    subtitle: 'Live Product · Passion Project',
+    description:
+      'Built a live platform where international students can browse 580+ Chinese universities and share reviews without creating an account. Recent work added tools for review authors to manage comments.',
+    tags: ['TypeScript', 'Supabase', 'Netlify', 'Full-Stack'],
+    repo: 'https://github.com/damitheswitch/therealchina',
+    live: 'https://therealchina.net',
   },
   {
     title: 'BrainIB: Replication Audit',
@@ -296,27 +333,6 @@ export const projects: Project[] = [
     description:
       'Production AI agents generating images, videos, and content while orchestrating complex e-commerce workflows through API pipelines, scrapers, and n8n automation.',
     tags: ['Multi-Agent Systems', 'n8n', 'LLMs', 'Python'],
-  },
-  {
-    title: 'Predictive Maintenance for Industrial Equipment',
-    subtitle: 'ML Pipeline',
-    description:
-      'End-to-end ML pipeline on 10,000 industrial sensor samples predicting binary equipment faults. Handled severe class imbalance with SMOTE and feature engineering, reaching 98%+ accuracy and F1.',
-    tags: ['XGBoost', 'Scikit-learn', 'Pandas', 'Python'],
-  },
-  {
-    title: 'Voice Assistant with Mood Detection',
-    subtitle: 'IoT Project',
-    description:
-      'Hardware assistant that analyzes facial features to detect user emotion, with low-latency API communication between an embedded edge device and a local processing server.',
-    tags: ['IoT', 'Computer Vision', 'Embedded', 'Python'],
-  },
-  {
-    title: 'Online Examination System',
-    subtitle: 'Web Platform',
-    description:
-      'Secure, role-based web platform for automated exam grading with real-time analytics dashboards, custom authentication, and a scalable database schema via Django ORM.',
-    tags: ['Django', 'REST APIs', 'PostgreSQL', 'Python'],
   },
 ];
 
@@ -401,6 +417,12 @@ export const languages = [
 ];
 
 export const volunteering = [
+  {
+    role: 'Officer · Liaison Department',
+    org: 'International Student Union · Xidian University',
+    period: 'Nov 2026 - Present',
+    description: 'Coordinate communication and outreach between international students, university offices, and partner organizations at Xidian University.',
+  },
   {
     role: 'Co-Founder',
     org: 'AIRMN · AI Research Moroccan Network',

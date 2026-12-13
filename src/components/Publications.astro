@@ -1,13 +1,33 @@
 ---
-import { publications, openSource, site } from '../data/resume';
+import { publications, openSource, news, site } from '../data/resume';
 ---
 
 <section id="publications">
   <div class="container">
-    <p class="section-label">01 · publications</p>
-    <h2 class="section-title">Research &amp; open source</h2>
+    <p class="section-label">01 · research</p>
+    <h2 class="section-title">Research, benchmarks &amp; tools</h2>
 
-    <h3 class="col-label">papers and preprints</h3>
+    <div class="news-card reveal">
+      <p class="col-label news-label">recent updates</p>
+      <ul class="news-list">
+        {
+          news.map((n) => (
+            <li>
+              <span class="news-date">{n.date}</span>
+              <span class="news-text">
+                {n.url ? (
+                  <a href={n.url} target="_blank" rel="noopener">{n.text}</a>
+                ) : (
+                  n.text
+                )}
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    <h3 class="col-label gap">papers and preprints</h3>
     <div class="papers">
       {
         publications.map((p, i) => (
@@ -40,7 +60,7 @@ import { publications, openSource, site } from '../data/resume';
       }
     </div>
 
-    <h3 class="col-label gap">open source</h3>
+    <h3 class="col-label gap">datasets, benchmarks &amp; tools</h3>
     <div class="papers">
       {
         openSource.map((o) => (
@@ -61,6 +81,12 @@ import { publications, openSource, site } from '../data/resume';
         ))
       }
     </div>
+
+    <p class="more reveal">
+      <a href={site.socials.huggingface} target="_blank" rel="noopener">
+        more datasets &amp; spaces on hugging face →
+      </a>
+    </p>
   </div>
 </section>
 
@@ -75,6 +101,55 @@ import { publications, openSource, site } from '../data/resume';
 
   .col-label.gap {
     margin-top: 44px;
+  }
+
+  .news-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 26px;
+  }
+
+  .news-label {
+    margin-bottom: 14px;
+  }
+
+  .news-list {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+  }
+
+  .news-list li {
+    display: grid;
+    grid-template-columns: 88px 1fr;
+    gap: 14px;
+    align-items: baseline;
+    font-size: 0.92rem;
+    color: var(--text-dim);
+  }
+
+  .news-date {
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    color: var(--accent);
+    white-space: nowrap;
+  }
+
+  .news-text a {
+    color: var(--text-dim);
+    transition: color 0.2s;
+  }
+
+  .news-text a:is(:hover, :focus-visible) {
+    color: var(--accent);
+  }
+
+  @media (max-width: 600px) {
+    .news-list li {
+      grid-template-columns: 1fr;
+      gap: 4px;
+    }
   }
 
   .papers {
@@ -200,5 +275,21 @@ import { publications, openSource, site } from '../data/resume';
     font-family: var(--mono);
     font-size: 0.72rem;
     color: var(--text-faint);
+  }
+
+  .more {
+    text-align: center;
+    margin-top: 40px;
+    font-family: var(--mono);
+    font-size: 0.9rem;
+  }
+
+  .more a {
+    color: var(--text-dim);
+    transition: color 0.2s;
+  }
+
+  .more a:hover {
+    color: var(--accent);
   }
 </style>
