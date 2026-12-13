@@ -43,8 +43,8 @@ export const contactIntro = "I'm open to research collaborations, internships, f
 
 export const about = [
   "I started out studying life sciences in Morocco, switched to computer science in China, and am now doing an M.Sc. in Artificial Intelligence at Xidian University.",
-  "My work sits at the intersection of AI and aging biology. Mostly, I audit whether published benchmarks, epigenetic clocks, and biological claims actually hold up under clean evaluation: hidden array reuse in methylation clocks, label-origin bias in worm lifespan screens, Cell Painting senescence assays, spatial transcriptomics, and memory-constrained LLM committees.",
-  "Before Xidian, I built production AI agent workflows in Hangzhou and shipped therealchina.net. I also co-founded AIRMN, a community of 100+ Moroccan AI researchers and builders, where our accepted AAAI TrustAgent Workshop paper started.",
+  "I work on AI for biology, aging research, and multi-agent LLM systems. My work spans computational tools, open benchmarks, and empirical studies across epigenetics, longevity pharmacology, spatial transcriptomics, Cell Painting, and collective LLM decision-making.",
+  "Before Xidian, I built production AI agent systems in Hangzhou and shipped therealchina.net. I also co-founded AIRMN, a community of 100+ Moroccan AI researchers and builders, where our accepted AAAI TrustAgent Workshop paper started.",
 ];
 
 export const currently = [
