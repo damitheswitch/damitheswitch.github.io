@@ -135,6 +135,8 @@ export const publications: Publication[] = [
       },
       { label: 'DOI', url: 'https://doi.org/10.21203/rs.3.rs-11884121/v1' },
       { label: 'Code & data', url: 'https://doi.org/10.5281/zenodo.24538122' },
+      { label: 'Hugging Face', url: 'https://huggingface.co/datasets/DAMIcn/drugage-worm-lifespan-benchmark' },
+      { label: 'Kaggle', url: 'https://www.kaggle.com/datasets/imadcharradi/drugage-worm-lifespan-benchmark' },
     ],
   },
   {
@@ -168,6 +170,30 @@ export interface OpenSourceItem {
 }
 
 export const openSource: OpenSourceItem[] = [
+  {
+    title: 'drugage-worm-lifespan-benchmark',
+    year: '2026',
+    description:
+      'Study-split, source-annotated C. elegans lifespan benchmark cohorts (Ribeiro, Barardo, Kapsiani, AgeXtend) and parsed DrugAge reference tables for leakage-safe geroprotector ML.',
+    url: 'https://huggingface.co/datasets/DAMIcn/drugage-worm-lifespan-benchmark',
+    tags: ['Dataset', 'Aging', 'Hugging Face', 'Kaggle'],
+  },
+  {
+    title: 'jump-senescence-audit',
+    year: '2026',
+    description:
+      'Scored perturbation tables across 12,597 ORF genes, 7,974 CRISPR knockouts, and 115,193 compounds from JUMP cpg0016 and PERISCOPE for preregistered senescence morphology auditing.',
+    url: 'https://huggingface.co/datasets/DAMIcn/jump-senescence-audit',
+    tags: ['Dataset', 'Cell Painting', 'Hugging Face', 'Kaggle'],
+  },
+  {
+    title: 'liver-mrna-nuclear-retention',
+    year: '2026',
+    description:
+      'Cross-assay spatial transcriptomics benchmark tables comparing nuclear-to-cytoplasmic mRNA density ratios across Xenium 5K, Visium HD (HiVis), bulk fractionation, and SenNet JAX.',
+    url: 'https://huggingface.co/datasets/DAMIcn/liver-mrna-nuclear-retention',
+    tags: ['Dataset', 'Spatial Transcriptomics', 'Hugging Face', 'Kaggle'],
+  },
   {
     title: 'china-universities',
     year: '2026',
@@ -226,6 +252,7 @@ export const projects: Project[] = [
       'Preregistered evaluation of whether JUMP cpg0016 and PERISCOPE Cell Painting atlases can rank genetic regulators of senescence-like arrest morphology. Found that apoptosis norm dominance, cell-count essentiality, feature pruning, and short assay windows confound both linear and cosine arrest scores.',
     tags: ['Cell Painting', 'Aging', 'Preregistered Audit', 'Python'],
     repo: 'https://github.com/damitheswitch/jump-senescence-audit',
+    live: 'https://huggingface.co/datasets/DAMIcn/jump-senescence-audit',
   },
   {
     title: 'Liver mRNA Nuclear Retention Benchmark',
@@ -234,6 +261,7 @@ export const projects: Project[] = [
       'Cross-assay benchmark of nuclear-to-cytoplasmic mRNA density ratios in liver across Xenium 5K, Visium HD (HiVis), and bulk fractionation. Audited 3 um perinuclear ring geometry bias, depth thinning vs cytoplasmic loss, and slide-column age confounding in SenNet JAX data.',
     tags: ['Spatial Transcriptomics', 'Xenium', 'Aging', 'Python'],
     repo: 'https://github.com/damitheswitch/liver-mrna-nuclear-retention',
+    live: 'https://huggingface.co/datasets/DAMIcn/liver-mrna-nuclear-retention',
   },
   {
     title: 'BrainIB: Replication Audit',
@@ -241,20 +269,6 @@ export const projects: Project[] = [
     description:
       'Completed a replication report on a graph information bottleneck model for brain networks. Compared the released model with simpler baselines and tested how implementation and evaluation choices affected the results.',
     tags: ['Brain Networks', 'Graph Learning', 'Reproducibility', 'PyTorch'],
-  },
-  {
-    title: 'Geroprotector Discovery Evidence Review',
-    subtitle: 'Aging Research · Manuscript in Progress',
-    description:
-      'Following my worm lifespan benchmark preprint, I am reviewing how computational studies nominate candidate geroprotectors and how often those candidates are tested in lifespan experiments.',
-    tags: ['Geroprotectors', 'Aging', 'Evidence Review'],
-  },
-  {
-    title: 'Rejuvenation Audit',
-    subtitle: 'Epigenetic Clocks & Reprogramming · Pilot Studies',
-    description:
-      'Ran two pilots on public datasets to examine how epigenetic clocks respond during partial reprogramming and direct cell conversion, and what those clock changes can tell us about biological age.',
-    tags: ['DNA Methylation', 'Aging', 'Cell Reprogramming', 'Python'],
   },
   {
     title: 'AIRMN',
