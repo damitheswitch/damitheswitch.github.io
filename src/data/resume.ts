@@ -135,6 +135,7 @@ export const publications: Publication[] = [
       },
       { label: 'DOI', url: 'https://doi.org/10.21203/rs.3.rs-11884121/v1' },
       { label: 'Code & data', url: 'https://doi.org/10.5281/zenodo.24538122' },
+      { label: 'Interactive demo', url: 'https://huggingface.co/spaces/DAMIcn/drugage-explorer' },
       { label: 'Hugging Face', url: 'https://huggingface.co/datasets/DAMIcn/drugage-worm-lifespan-benchmark' },
       { label: 'Kaggle', url: 'https://www.kaggle.com/datasets/imadcharradi/drugage-worm-lifespan-benchmark' },
     ],
@@ -146,6 +147,9 @@ export const publications: Publication[] = [
     year: '2026',
     url: 'https://arxiv.org/abs/2610.37624',
     note: 'Accepted at the AAAI TrustAgent Workshop. Camera-ready version in preparation.',
+    links: [
+      { label: 'Interactive demo', url: 'https://huggingface.co/spaces/AIRMN-1/collective-memory-demo' },
+    ],
   },
   {
     title: 'Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy',
@@ -156,6 +160,7 @@ export const publications: Publication[] = [
     note: 'An audit of hidden array reuse and its consequences for epigenetic clock evaluation.',
     links: [
       { label: 'DOI', url: 'https://doi.org/10.21203/rs.3.rs-11898022/v1' },
+      { label: 'Interactive demo', url: 'https://huggingface.co/spaces/DAMIcn/methylaudit-explorer' },
       { label: 'Code', url: 'https://github.com/damitheswitch/hidden-replicates-methylation' },
     ],
   },
