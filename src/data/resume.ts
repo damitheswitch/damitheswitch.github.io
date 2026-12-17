@@ -151,17 +151,17 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
-    title: 'Compound rankings in worm lifespan benchmarks differ by the study supplying the label',
+    title: 'Study provenance shapes compound rankings in worm lifespan prediction benchmarks',
     authors: ['Imad Charradi'],
-    venue: 'Research Square preprint · v1',
+    venue: 'Research Square preprint · v2',
     year: '2026',
-    url: 'https://www.researchsquare.com/article/rs-11884121/v1',
+    url: 'https://www.researchsquare.com/article/rs-11884121/v2',
     links: [
       {
         label: 'PDF',
-        url: 'https://assets-eu.researchsquare.com/files/rs-11884121/v1_covered_70f6a20d-0ca1-4f9e-805b-e5b8e8610159.pdf?c=1796049454',
+        url: 'https://assets-eu.researchsquare.com/files/rs-11884121/v2_covered_854ecb92-eab7-464b-9592-c16ea498e2f0.pdf?c=1797409908',
       },
-      { label: 'DOI', url: 'https://doi.org/10.21203/rs.3.rs-11884121/v1' },
+      { label: 'DOI', url: 'https://doi.org/10.21203/rs.3.rs-11884121/v2' },
       { label: 'Code & data', url: 'https://doi.org/10.5281/zenodo.24538122' },
       { label: 'Interactive demo', url: 'https://huggingface.co/spaces/DAMIcn/drugage-explorer' },
       { label: 'Hugging Face', url: 'https://huggingface.co/datasets/DAMIcn/drugage-worm-lifespan-benchmark' },
