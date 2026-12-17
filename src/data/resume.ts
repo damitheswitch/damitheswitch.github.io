@@ -54,6 +54,7 @@ export const currently = [
 ];
 
 export interface NewsItem {
+  // Kept for ordering, not rendered: most items share a month for now.
   date: string;
   text: string;
   url?: string;
@@ -63,7 +64,7 @@ export const news: NewsItem[] = [
   {
     date: 'Dec 2026',
     text: 'Submitted hidden DNA methylation array reuse manuscript (methylaudit) to Genome Biology.',
-    url: 'https://doi.org/10.21203/rs.3.rs-11898022/v1',
+    url: 'https://doi.org/10.21203/rs.3.rs-11898022/v2',
   },
   {
     date: 'Dec 2026',
@@ -149,11 +150,31 @@ export interface Publication {
   links?: { label: string; url: string }[];
 }
 
+// Ordered strongest first, not by date. The first one gets the featured card.
 export const publications: Publication[] = [
+  {
+    title: 'Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy',
+    authors: ['Imad Charradi', 'Rongfang Wang', 'Zhiguo Zhou'],
+    venue: 'Submitted to Genome Biology · Research Square preprint v2',
+    year: '2026',
+    url: 'https://www.researchsquare.com/article/rs-11898022/v2',
+    note: 'An audit of hidden array reuse and its consequences for epigenetic clock evaluation.',
+    links: [
+      {
+        label: 'PDF',
+        url: 'https://assets-eu.researchsquare.com/files/rs-11898022/v2_covered_36a61277-e637-48e6-9321-f5dc6e1c7482.pdf',
+      },
+      { label: 'DOI', url: 'https://doi.org/10.21203/rs.3.rs-11898022/v2' },
+      { label: 'Code', url: 'https://github.com/damitheswitch/hidden-replicates-methylation' },
+      { label: 'Data', url: 'https://doi.org/10.5281/zenodo.24076744' },
+      { label: 'Interactive demo', url: 'https://huggingface.co/spaces/DAMIcn/methylaudit-explorer' },
+      { label: 'bio.tools', url: 'https://bio.tools/methylaudit' },
+    ],
+  },
   {
     title: 'Study provenance shapes compound rankings in worm lifespan prediction benchmarks',
     authors: ['Imad Charradi'],
-    venue: 'Research Square preprint · v2',
+    venue: 'Submitted to npj Aging · Research Square preprint v2',
     year: '2026',
     url: 'https://www.researchsquare.com/article/rs-11884121/v2',
     links: [
@@ -176,20 +197,10 @@ export const publications: Publication[] = [
     url: 'https://arxiv.org/abs/2610.37624',
     note: 'Accepted at the AAAI TrustAgent Workshop. Camera-ready version in preparation.',
     links: [
+      { label: 'PDF', url: 'https://arxiv.org/pdf/2610.37624' },
+      { label: 'arXiv', url: 'https://arxiv.org/abs/2610.37624' },
       { label: 'Interactive demo', url: 'https://huggingface.co/spaces/AIRMN-1/collective-memory-demo' },
-    ],
-  },
-  {
-    title: 'Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy',
-    authors: ['Imad Charradi', 'Rongfang Wang'],
-    venue: 'Research Square preprint · v1',
-    year: '2026',
-    url: 'https://www.researchsquare.com/article/rs-11898022/v1',
-    note: 'An audit of hidden array reuse and its consequences for epigenetic clock evaluation.',
-    links: [
-      { label: 'DOI', url: 'https://doi.org/10.21203/rs.3.rs-11898022/v1' },
-      { label: 'Interactive demo', url: 'https://huggingface.co/spaces/DAMIcn/methylaudit-explorer' },
-      { label: 'Code', url: 'https://github.com/damitheswitch/hidden-replicates-methylation' },
+      { label: 'Hugging Face', url: 'https://huggingface.co/papers/2610.37624' },
     ],
   },
 ];
@@ -200,6 +211,7 @@ export interface OpenSourceItem {
   description: string;
   url: string;
   tags: string[];
+  links: { label: string; url: string }[];
 }
 
 export const openSource: OpenSourceItem[] = [
@@ -209,7 +221,13 @@ export const openSource: OpenSourceItem[] = [
     description:
       'Open-source Python CLI and auditing graph for detecting hidden reused and same-source DNA methylation arrays across public GEO cohorts before epigenetic clock evaluation.',
     url: 'https://github.com/damitheswitch/hidden-replicates-methylation',
-    tags: ['Software', 'Epigenetics', 'GitHub', 'HF Space'],
+    tags: ['Software', 'Epigenetics'],
+    links: [
+      { label: 'GitHub', url: 'https://github.com/damitheswitch/hidden-replicates-methylation' },
+      { label: 'bio.tools', url: 'https://bio.tools/methylaudit' },
+      { label: 'Zenodo', url: 'https://doi.org/10.5281/zenodo.24075801' },
+      { label: 'Interactive demo', url: 'https://huggingface.co/spaces/DAMIcn/methylaudit-explorer' },
+    ],
   },
   {
     title: 'drugage-worm-lifespan-benchmark',
@@ -217,7 +235,13 @@ export const openSource: OpenSourceItem[] = [
     description:
       'Study-split, source-annotated C. elegans lifespan benchmark cohorts (Ribeiro, Barardo, Kapsiani, AgeXtend) and parsed DrugAge reference tables for leakage-safe geroprotector ML.',
     url: 'https://huggingface.co/datasets/DAMIcn/drugage-worm-lifespan-benchmark',
-    tags: ['Dataset', 'Aging', 'Hugging Face', 'Kaggle 10/10'],
+    tags: ['Dataset', 'Aging'],
+    links: [
+      { label: 'Hugging Face', url: 'https://huggingface.co/datasets/DAMIcn/drugage-worm-lifespan-benchmark' },
+      { label: 'Kaggle 10/10', url: 'https://www.kaggle.com/datasets/imadcharradi/drugage-worm-lifespan-benchmark' },
+      { label: 'Zenodo', url: 'https://doi.org/10.5281/zenodo.24538122' },
+      { label: 'Interactive demo', url: 'https://huggingface.co/spaces/DAMIcn/drugage-explorer' },
+    ],
   },
   {
     title: 'jump-senescence-audit',
@@ -225,7 +249,12 @@ export const openSource: OpenSourceItem[] = [
     description:
       'Scored perturbation tables across 12,597 ORF genes, 7,974 CRISPR knockouts, and 115,193 compounds from JUMP cpg0016 and PERISCOPE for preregistered senescence morphology evaluation.',
     url: 'https://huggingface.co/datasets/DAMIcn/jump-senescence-audit',
-    tags: ['Dataset', 'Cell Painting', 'Hugging Face', 'Kaggle 10/10'],
+    tags: ['Dataset', 'Cell Painting'],
+    links: [
+      { label: 'GitHub', url: 'https://github.com/damitheswitch/jump-senescence-audit' },
+      { label: 'Hugging Face', url: 'https://huggingface.co/datasets/DAMIcn/jump-senescence-audit' },
+      { label: 'Kaggle 10/10', url: 'https://www.kaggle.com/datasets/imadcharradi/jump-senescence-audit' },
+    ],
   },
   {
     title: 'liver-mrna-nuclear-retention',
@@ -233,7 +262,12 @@ export const openSource: OpenSourceItem[] = [
     description:
       'Cross-assay spatial transcriptomics benchmark tables comparing nuclear-to-cytoplasmic mRNA density ratios across Xenium 5K, Visium HD (HiVis), bulk fractionation, and SenNet JAX.',
     url: 'https://huggingface.co/datasets/DAMIcn/liver-mrna-nuclear-retention',
-    tags: ['Dataset', 'Spatial Transcriptomics', 'Hugging Face', 'Kaggle 10/10'],
+    tags: ['Dataset', 'Spatial Transcriptomics'],
+    links: [
+      { label: 'GitHub', url: 'https://github.com/damitheswitch/liver-mrna-nuclear-retention' },
+      { label: 'Hugging Face', url: 'https://huggingface.co/datasets/DAMIcn/liver-mrna-nuclear-retention' },
+      { label: 'Kaggle 10/10', url: 'https://www.kaggle.com/datasets/imadcharradi/liver-mrna-nuclear-retention' },
+    ],
   },
   {
     title: 'china-universities',
@@ -241,7 +275,12 @@ export const openSource: OpenSourceItem[] = [
     description:
       'Open dataset of 582 Chinese universities: names, location, 985/211 tags, rankings, and crests. 1,200+ downloads across Hugging Face and Kaggle.',
     url: 'https://huggingface.co/datasets/DAMIcn/china-universities',
-    tags: ['Dataset', 'Hugging Face', 'Kaggle 10/10'],
+    tags: ['Dataset'],
+    links: [
+      { label: 'GitHub', url: 'https://github.com/damitheswitch/china-universities-dataset' },
+      { label: 'Hugging Face', url: 'https://huggingface.co/datasets/DAMIcn/china-universities' },
+      { label: 'Kaggle 10/10', url: 'https://www.kaggle.com/datasets/imadcharradi/china-universities' },
+    ],
   },
 ];
 
