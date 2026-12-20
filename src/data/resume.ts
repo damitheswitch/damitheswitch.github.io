@@ -63,7 +63,7 @@ export interface NewsItem {
 export const news: NewsItem[] = [
   {
     date: 'Dec 2026',
-    text: 'Submitted hidden DNA methylation array reuse manuscript (methylaudit) to Genome Biology.',
+    text: 'Released methylaudit and a preprint on hidden reuse of DNA methylation arrays across public datasets.',
     url: 'https://doi.org/10.21203/rs.3.rs-11898022/v2',
   },
   {
@@ -155,7 +155,7 @@ export const publications: Publication[] = [
   {
     title: 'Hidden reuse of DNA methylation arrays across public datasets can inflate apparent epigenetic clock accuracy',
     authors: ['Imad Charradi', 'Rongfang Wang', 'Zhiguo Zhou'],
-    venue: 'Submitted to Genome Biology · Research Square preprint v2',
+    venue: 'Research Square preprint · v2',
     year: '2026',
     url: 'https://www.researchsquare.com/article/rs-11898022/v2',
     note: 'An audit of hidden array reuse and its consequences for epigenetic clock evaluation.',
@@ -174,7 +174,7 @@ export const publications: Publication[] = [
   {
     title: 'Study provenance shapes compound rankings in worm lifespan prediction benchmarks',
     authors: ['Imad Charradi'],
-    venue: 'Submitted to npj Aging · Research Square preprint v2',
+    venue: 'Research Square preprint · v2',
     year: '2026',
     url: 'https://www.researchsquare.com/article/rs-11884121/v2',
     links: [
